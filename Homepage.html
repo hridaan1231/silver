@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Buddy</title>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Study Buddy <i class="fa-solid fa-lightbulb"></i></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Our Members</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="https://cdn-icons-png.flaticon.com/512/2972/2972121.png" alt="Logo" class="hero-logo">
+    <h1>Study <span class="light">Buddy</span><br>Learning <span class="primary">Partner</span></h1>
+    <p>Where learning meets innovation, empowering every student to reach their potential.</p>
+    <a href="#products" class="btn-primary">Go to Login Page</a>
+  </section>
+
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <h2>Our Members</h2>
+    <div class="product-grid">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4149/4149670.png" alt="">
+        <br></br>
+        <br></br>
+        <br></br>
+        <h3>Shubham Subedi</h3>
+       
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="">
+       <br></br>
+        <br></br>
+        <br></br>
+        <h3>Hridaan Tiwari</h3>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/841/841364.png" alt="">
+        <br></br>
+        <br></br>
+        <br></br>
+        <h3>Souravi Hamal</h3>
+        
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/841/841364.png" alt="">
+        <br></br>
+        <br></br>
+        <br></br>
+        <h3>Sulok Gurung</h3>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>
+      Have questions or want to collaborate? Reach out to us at
+      <span class="highlight">smthg@gmail.com</span>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2025 Study Buddy. All rights reserved.
+  </footer>
+  <script>
+  
+  const loginBtn = document.querySelector('.btn-primary');
+
+  loginBtn.addEventListener('click', function(event) {
+    event.preventDefault(); 
+    window.location.href = 'login.html'; 
+  });
+</script>
+
+</body>
+</html>
